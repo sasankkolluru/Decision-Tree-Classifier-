@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "created_at": "2026-12-01T17:31:54.604680+00:00",
+  "model_path": "artifacts\\models\\titanic_pipeline_v1.joblib",
+  "processed_dataset_path": "data\\processed\\train_processed_v1.csv",
+  "model_sha256": "033d03414bc3ac48d2b1bb62ab42ab110fcda2b6ce456e41fc8d68ba4305728d",
+  "processed_dataset_sha256": "fe05f6f53b1aa864688c7560597912ab18df415cfe418283e88b938fb01ac81d",
+  "metrics": {
+    "accuracy": 0.8379888268156425,
+    "precision": 0.7941176470588235,
+    "recall": 0.782608695652174,
+    "f1_score": 0.7883211678832117,
+    "roc_auc": 0.852635046113307
+  },
+  "parameters": {
+    "criterion": "gini",
+    "max_depth": 5,
+    "min_samples_split": 6,
+    "min_samples_leaf": 5,
+    "class_weight": "balanced",
+    "ccp_alpha": 0.001
+  },
+  "decision_threshold": 0.6200000000000001,
+  "cross_validation_accuracy": 0.8076726090810599
+}

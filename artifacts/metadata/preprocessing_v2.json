@@ -1,0 +1,44 @@
+{
+  "version": "v2",
+  "training_timestamp": "2026-12-01T17:34:19.786641+00:00",
+  "feature_columns": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Embarked",
+    "FamilySize",
+    "IsAlone",
+    "Title",
+    "AgeBand",
+    "FareBand",
+    "SexPclass"
+  ],
+  "target": "Survived",
+  "missing_handling": {
+    "Age": "median",
+    "Embarked": "most_frequent",
+    "Cabin": "dropped",
+    "Ticket": "dropped",
+    "PassengerId": "excluded",
+    "Name": "title_extracted_then_dropped"
+  },
+  "categorical_encoding": "OneHotEncoder(handle_unknown=ignore)",
+  "scaler": "MinMaxScaler",
+  "feature_selection": "SelectKBest(chi2)",
+  "k": 22,
+  "cross_validation_accuracy": 0.8273022751895992,
+  "decision_threshold": 0.585,
+  "scaling_comparison": {
+    "minmax": {
+      "accuracy": 0.8156424581005587
+    },
+    "standard": {
+      "accuracy": 0.8156424581005587
+    }
+  },
+  "dataset_provenance": "The Kaggle Titanic training dataset mirrored by datasciendojo/datasets.",
+  "version_label": "parameter and cleaning experiment using the original 891-row dataset"
+}

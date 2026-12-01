@@ -1,0 +1,62 @@
+schema: '2.0'
+stages:
+  train_v1:
+    cmd: python main.py --version v1
+    deps:
+    - path: config
+      hash: md5
+      md5: 6639cff63aad9bd8bcc013a063c5281c.dir
+      size: 1205
+      nfiles: 2
+    - path: data/raw/train.csv
+      hash: md5
+      md5: 61fdd54abdbf6a85b778e937122e1194
+      size: 60302
+    - path: main.py
+      hash: md5
+      md5: 1fc757d2255dfaebc61fb6ceaa10b472
+      size: 10755
+    - path: src
+      hash: md5
+      md5: 8623c0860be971751eb7a73e55d06476.dir
+      size: 13245
+      nfiles: 16
+    outs:
+    - path: artifacts/models/titanic_pipeline_v1.joblib
+      hash: md5
+      md5: fd63d6281b825eb250bd198091c6b740
+      size: 10388
+    - path: data/processed/train_processed_v1.csv
+      hash: md5
+      md5: 82c08bf89bbfd04f6d76202344e87038
+      size: 86969
+  train_v2:
+    cmd: python main.py --version v2
+    deps:
+    - path: config
+      hash: md5
+      md5: 6639cff63aad9bd8bcc013a063c5281c.dir
+      size: 1205
+      nfiles: 2
+    - path: data/raw/train.csv
+      hash: md5
+      md5: 61fdd54abdbf6a85b778e937122e1194
+      size: 60302
+    - path: main.py
+      hash: md5
+      md5: 1fc757d2255dfaebc61fb6ceaa10b472
+      size: 10755
+    - path: src
+      hash: md5
+      md5: 8623c0860be971751eb7a73e55d06476.dir
+      size: 13245
+      nfiles: 16
+    outs:
+    - path: artifacts/models/titanic_pipeline_v2.joblib
+      hash: md5
+      md5: 6766d221c32eb2e096f55efd6f472319
+      size: 18228
+    - path: data/processed/train_processed_v2.csv
+      hash: md5
+      md5: 82c08bf89bbfd04f6d76202344e87038
+      size: 86969

@@ -1,0 +1,41 @@
+project:
+  name: Titanic_Survival_Predictor
+  seed: 42
+  mlflow_experiment: Titanic_Decision_Tree_Experiments
+  registered_model_name: Titanic_Survival_Classifier
+
+data:
+  raw_path: data/raw/train.csv
+  processed_train_path: data/processed/train_processed_v{version}.csv
+  target: Survived
+  test_size: 0.2
+  stratify: true
+  drop_columns:
+    - PassengerId
+    - Name
+    - Ticket
+    - Cabin
+
+eda:
+  missing_report: reports/metrics/missing_values.csv
+  figures_dir: reports/figures
+
+feature_selection:
+  k: 22
+  chi2_score_threshold: 0.0
+
+scaling:
+  comparison: true
+  methods:
+    - minmax
+    - standard
+
+paths:
+  interim_dir: data/interim
+  processed_dir: data/processed
+  versions_dir: data/versions
+  model_dir: artifacts/models
+  preprocessor_dir: artifacts/preprocessors
+  metadata_dir: artifacts/metadata
+  report_dir: reports
+  mlflow_dir: mlruns

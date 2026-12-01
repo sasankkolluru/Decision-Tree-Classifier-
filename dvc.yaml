@@ -1,0 +1,21 @@
+stages:
+  train_v1:
+    cmd: python main.py --version v1
+    deps:
+      - data/raw/train.csv
+      - main.py
+      - src
+      - config
+    outs:
+      - data/processed/train_processed_v1.csv
+      - artifacts/models/titanic_pipeline_v1.joblib
+  train_v2:
+    cmd: python main.py --version v2
+    deps:
+      - data/raw/train.csv
+      - main.py
+      - src
+      - config
+    outs:
+      - data/processed/train_processed_v2.csv
+      - artifacts/models/titanic_pipeline_v2.joblib
